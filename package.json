@@ -1,0 +1,13 @@
+{
+  "name": "database-replica-origin-filter-validator",
+  "version": "1.0.0",
+  "description": "离线验证逻辑复制 origin 过滤、回环路径、错误应用记录与修复顺序，不连接数据库",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
